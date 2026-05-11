@@ -1,0 +1,209 @@
+{
+  "info": {
+    "_postman_id": "2e66bc7c-b341-4be1-81ec-ca1a7f60f6c5",
+    "name": "OperazioniCRUD 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54284260",
+    "_collection_link": "https://go.postman.co/collection/54284260-2e66bc7c-b341-4be1-81ec-ca1a7f60f6c5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "CreazioneAuto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"modelName\": \"Ford Fiesta Mk9\",\r\n    \"type\": \"UTILITARIA\"\r\n} ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/cars",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PrendiTutte",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PrendiPerID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PrendiNonEsistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars/17",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars",
+            "17"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AggiornaType",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars/2?type=SUV",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars",
+            "2"
+          ],
+          "query": [
+            {
+              "key": "type",
+              "value": "SUV"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AggiornaNonEsistente",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars/17?type=SPORTIVA",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars",
+            "17"
+          ],
+          "query": [
+            {
+              "key": "type",
+              "value": "SPORTIVA"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteMirato",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteNonEsistente",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars/17",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars",
+            "17"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CancellaTutto",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/cars",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "cars"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
